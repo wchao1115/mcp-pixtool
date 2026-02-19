@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "mcp-pixtool": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${workspaceFolder}/server.js"]
+    }
+  }
+}

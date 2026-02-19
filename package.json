@@ -1,0 +1,16 @@
+{
+  "name": "mcp-pixtool",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["mcp", "pix", "pixtool", "gpu-capture", "d3d12"],
+  "license": "MIT",
+  "type": "module",
+  "description": "MCP server wrapping pixtool.exe for PIX GPU capture workflows",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^4.3.6"
+  }
+}

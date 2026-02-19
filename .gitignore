@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Captures
+captures/*.wpix
+
+# Sample app build artifacts
+samples/*/build/
+
+# Downloaded NuGet packages
+samples/*/packages/
+nuget.exe
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.user
+*.suo
